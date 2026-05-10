@@ -1,0 +1,27 @@
+# --- Compiled Binaries ---
+main
+main.exe
+NanoAgent
+NanoAgent.exe
+bootstrap
+*.bin
+*.out
+
+# --- AI Models (Crucial) ---
+# Do not upload GGUF files; they are too large for GitHub
+models/
+*.gguf
+
+# --- Nim Build Artifacts ---
+nimcache/
+nimbincache/
+nimble_cache/
+
+# --- Local Environment & Logs ---
+.env
+*.log
+tmp/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
